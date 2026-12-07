@@ -1345,7 +1345,7 @@
       "price": "239 020 000 ₽",
       "priceNote": "",
       "final": "",
-      "resultType": "failed",
+      "resultType": "sold",
       "result": "239 020 000 ₽",
       "area": "231 м²",
       "cadastral": "77:01:0001051:2485",
@@ -1404,7 +1404,7 @@
         "images/1793277845987----.jpg"
       ],
       "docs": [],
-      "archiveDate": 1796629636939
+      "archiveDate": 1796630911067
     },
     {
       "id": "П-2026-021",
