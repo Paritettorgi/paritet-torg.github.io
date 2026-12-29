@@ -112,13 +112,17 @@
   }
       .ny-garland{height:3px;background:linear-gradient(90deg,rgba(212,165,116,.25),rgba(212,165,116,.7),rgba(212,165,116,.25));animation:nygl 6s ease-in-out infinite}
   @keyframes nygl{0%,100%{opacity:.45}50%{opacity:.9}}
+    .ny-logo{height:88px;width:auto;vertical-align:middle;filter:drop-shadow(0 3px 8px rgba(0,0,0,.2));animation:nysway 4s ease-in-out infinite}
+  @keyframes nysway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  @media(max-width:760px){.ny-logo{height:60px}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap top">
-    <a class="logo" href="#" data-page="home"><img src="logo.png" alt="ТОРГИ.ПЛЮС — на шаг впереди"></a>
+    <img src="logo.png" alt="ТОРГИ.ПЛЮС" style="display:none"></a>
+    <img class="ny-logo" src="ny-ball.png" alt="ТОРГИ.ПЛЮС — с Новым годом">
     <nav id="nav"></nav>
   </div>
   <div class="gold-line"></div>
