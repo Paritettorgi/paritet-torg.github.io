@@ -110,6 +110,12 @@
     .m-grid{grid-template-columns:1fr}.top{flex-wrap:wrap}nav{margin-left:0}
     nav .sub{position:static;box-shadow:none;border:0;border-left:2px solid var(--gold)}
   }
+    .ny-garland{height:5px;background:repeating-linear-gradient(90deg,#e23b3b 0 22px,#2f8f4e 22px 44px,#D4A574 44px 66px,#fff 66px 88px);background-size:200% 100%;animation:nygl 5s linear infinite}
+  @keyframes nygl{to{background-position:200% 0}}
+  #ny-snow{position:fixed;inset:0;pointer-events:none;z-index:9998;overflow:hidden}
+  .snowflake{position:absolute;top:-12px;color:#fff;text-shadow:0 0 6px rgba(255,255,255,.7);animation:nyfall linear infinite;will-change:transform}
+  @keyframes nyfall{to{transform:translateY(105vh) rotate(360deg)}}
+  .ny-note{text-align:center;color:var(--gold);font-size:.82rem;letter-spacing:.04em;padding:14px 10px 0}
 </style>
 </head>
 <body>
@@ -121,7 +127,7 @@
   </div>
   <div class="gold-line"></div>
 </header>
-
+<div class="ny-garland"></div>
 <main><div class="wrap" id="main"></div></main>
 
 <footer>
@@ -420,5 +426,10 @@ function toast(t){const el=document.getElementById('toast');el.textContent=t;el.
 initSite();
 </script>
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <div class="ny-note">🎄 С наступающим Новым годом! ТОРГИ.ПЛЮС поздравляет вас и желает успешных сделок в новом году 🎄</div>
+<div id="ny-snow"></div>
+<script>
+(function(){var box=document.getElementById('ny-snow');if(!box)return;var gl=['❄','❅','❆','•'];for(var i=0;i<34;i++){var s=document.createElement('span');s.className='snowflake';s.textContent=gl[i%gl.length];s.style.left=Math.random()*100+'vw';s.style.fontSize=(8+Math.random()*14)+'px';s.style.opacity=(0.4+Math.random()*0.6).toFixed(2);s.style.animationDuration=(6+Math.random()*8).toFixed(1)+'s';s.style.animationDelay=(-Math.random()*10).toFixed(1)+'s';box.appendChild(s);}})();
+</script>
 </body>
 </html>
