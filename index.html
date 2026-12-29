@@ -110,12 +110,8 @@
     .m-grid{grid-template-columns:1fr}.top{flex-wrap:wrap}nav{margin-left:0}
     nav .sub{position:static;box-shadow:none;border:0;border-left:2px solid var(--gold)}
   }
-    .ny-garland{height:5px;background:repeating-linear-gradient(90deg,#e23b3b 0 22px,#2f8f4e 22px 44px,#D4A574 44px 66px,#fff 66px 88px);background-size:200% 100%;animation:nygl 5s linear infinite}
-  @keyframes nygl{to{background-position:200% 0}}
-  #ny-snow{position:fixed;inset:0;pointer-events:none;z-index:9998;overflow:hidden}
-  .snowflake{position:absolute;top:-12px;color:#fff;text-shadow:0 0 6px rgba(255,255,255,.7);animation:nyfall linear infinite;will-change:transform}
-  @keyframes nyfall{to{transform:translateY(105vh) rotate(360deg)}}
-  .ny-note{text-align:center;color:var(--gold);font-size:.82rem;letter-spacing:.04em;padding:14px 10px 0}
+      .ny-garland{height:3px;background:linear-gradient(90deg,rgba(212,165,116,.25),rgba(212,165,116,.7),rgba(212,165,116,.25));animation:nygl 6s ease-in-out infinite}
+  @keyframes nygl{0%,100%{opacity:.45}50%{opacity:.9}}
 </style>
 </head>
 <body>
