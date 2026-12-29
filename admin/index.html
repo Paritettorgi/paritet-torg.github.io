@@ -303,9 +303,9 @@ $('#saveTextBtn').onclick=async()=>{
     await saveLots('текст срочного выкупа');
     toast('Текст сохранён');
     $('#settings').hidden=true;$('#list').hidden=false;
-  }catch(e){toast('Ошибка: '+e.message);}
+    }catch(e){alert('НЕ сохранено! '+e.message);await load();}
 };
-function addExtraRow(d){
+$('#delBtn').onclick=async()=>{
   const div=document.createElement('div');div.className='drow';
   div.innerHTML=`<input placeholder="Название (WhatsApp, адрес офиса…)" value="${(d&&d.label)||''}"><input placeholder="Значение" value="${(d&&d.value)||''}"><input placeholder="Ссылка (необязательно)" value="${(d&&d.url)||''}"><button class="sec" type="button">✕</button>`;
   div.querySelector('button').onclick=()=>div.remove();
@@ -341,7 +341,7 @@ $('#saveContactsBtn').onclick=async()=>{
     l.resultType='failed';l.result='Торги не состоялись';
   }else return;
     l.status='archive';l.archiveDate=Date.now();
-    try{
+     try{
     await saveLots('лот в архив');
     toast('Лот перемещён в архив');
     renderList();
